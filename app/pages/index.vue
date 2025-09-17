@@ -69,10 +69,10 @@ const experiences = [
       "Developed responsive web interfaces, implemented API integrations, and optimized user experience design",
     technologies: [],
     employmentType: "Full-time",
-    workMode: "Onsite",
+    workMode: "Contract",
   },
   {
-    period: "Dec 2021 - June 2022",
+    period: "Aug 2021 - Feb 2022",
     title: "Frontend Developer",
     company: "Pax Creation Co Ltd",
     companyUrl: "#",
@@ -80,15 +80,15 @@ const experiences = [
       "Developed responsive web interfaces, implemented API integrations, and optimized user experience design",
     technologies: [],
     employmentType: "Full-time",
-    workMode: "Onsite",
+    workMode: "Contract",
   },
 ];
 
 const projects = [
   {
-    title: "Multi-Platform Gaming Web Application",
+    title: "Multi-Platform Gaming",
     period: "March 2024 - Aug 2025",
-    role: "Frontend",
+    role: "Lead Engineer",
     description:
       "Multi-platform gaming web application targeting European markets with casino games, sports betting, and social gaming features. Built with Vue.js 3/Nuxt.js 3 supporting multiple domains and brands through unified architecture.",
     technologies: [
@@ -368,13 +368,13 @@ onUnmounted(() => {
           <section id="about" class="space-y-8 mb-24">
             <h2 class="text-3xl font-bold text-white mb-8">About</h2>
             <p class="text-lg leading-relaxed">
-              I'm an experienced Full-Stack Software Engineer with
-              <strong class="text-white">5 years</strong> of hands-on experience
-              in designing, developing, and deploying scalable web applications
-              and enterprise systems. I have strong expertise in both frontend
-              and backend development using modern JavaScript frameworks
-              (Vue.js, Nuxt.js, React.js, Next.js) and robust backend stacks
-              (Laravel, Node.js, NestJS).
+              I'm an experienced
+              <strong class="text-white">Full-Stack Software Engineer</strong>
+              with <strong class="text-white">5 years</strong> of hands-on
+              experience in designing, developing, and deploying scalable web
+              applications and enterprise systems. I've strong expertise in both
+              frontend and backend development using modern JavaScript
+              frameworks and robust backend stacks.
             </p>
             <p class="text-lg leading-relaxed">
               Currently, I'm a
@@ -416,12 +416,12 @@ onUnmounted(() => {
                   <span
                     class="px-4 py-2 bg-slate-800 text-cyan-300 text-sm rounded-lg border border-slate-700 font-medium"
                   >
-                    PHP
+                    JavaScript
                   </span>
                   <span
                     class="px-4 py-2 bg-slate-800 text-cyan-300 text-sm rounded-lg border border-slate-700 font-medium"
                   >
-                    JavaScript
+                    PHP
                   </span>
                 </div>
               </div>
@@ -500,11 +500,6 @@ onUnmounted(() => {
                   <span
                     class="px-4 py-2 bg-slate-800 text-cyan-300 text-sm rounded-lg border border-slate-700 font-medium"
                   >
-                    NodeJS
-                  </span>
-                  <span
-                    class="px-4 py-2 bg-slate-800 text-cyan-300 text-sm rounded-lg border border-slate-700 font-medium"
-                  >
                     NestJS
                   </span>
                 </div>
@@ -528,11 +523,6 @@ onUnmounted(() => {
                     class="px-4 py-2 bg-slate-800 text-cyan-300 text-sm rounded-lg border border-slate-700 font-medium"
                   >
                     Cloudflare
-                  </span>
-                  <span
-                    class="px-4 py-2 bg-slate-800 text-cyan-300 text-sm rounded-lg border border-slate-700 font-medium"
-                  >
-                    Heroku
                   </span>
                   <span
                     class="px-4 py-2 bg-slate-800 text-cyan-300 text-sm rounded-lg border border-slate-700 font-medium"
@@ -617,12 +607,12 @@ onUnmounted(() => {
                   v-if="exp.employmentType || exp.workMode"
                   class="flex flex-wrap items-center gap-2 mb-4"
                 >
-                  <span
+                  <!-- <span
                     v-if="exp.employmentType"
                     class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold border border-emerald-700/60 bg-emerald-900/30 text-emerald-300 tracking-wide"
                   >
                     {{ exp.employmentType }}
-                  </span>
+                  </span> -->
                   <span
                     v-if="exp.workMode"
                     class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold border border-cyan-700/60 bg-cyan-900/30 text-cyan-300 tracking-wide"
